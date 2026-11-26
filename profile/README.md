@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/astral-app/assets/main/logo.svg" width="120" alt="astral logo" />
+<img src="https://raw.githubusercontent.com/astral-app/.github/main/profile/logo.svg" width="120" alt="astral logo" />
 
 <h1>astral</h1>
 
