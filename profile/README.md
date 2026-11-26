@@ -8,8 +8,4 @@
 
 Lua plugins, themes, icon packs and emoji packs, drawn by Discord's own components.
 
-<br />
-
-**[astral](https://github.com/astral-app/astral)** · [Assets](https://github.com/astral-app/assets)
-
 </div>
