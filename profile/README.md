@@ -10,6 +10,6 @@ Lua plugins, themes, icon packs and emoji packs, drawn by Discord's own componen
 
 <br />
 
-**[astral](https://github.com/astral-app/astral)** · [Assets](https://github.com/astral-app/assets) · [Docs](https://astral-app.github.io/astral/)
+**[astral](https://github.com/astral-app/astral)** · [Assets](https://github.com/astral-app/assets)
 
 </div>
