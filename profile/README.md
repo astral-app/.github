@@ -8,9 +8,8 @@
 
 Lua plugins, themes, icon packs and emoji packs, drawn by Discord's own components.
 
-</div>
+<br />
 
-| Repository | What it holds |
-| --- | --- |
-| [astral](https://github.com/astral-app/astral) | The mod: the iOS and Android loaders, the plugin runtime and the first-party addons |
-| [assets](https://github.com/astral-app/assets) | The logo and background |
+**[astral](https://github.com/astral-app/astral)** · [Assets](https://github.com/astral-app/assets) · [Docs](https://astral-app.github.io/astral/)
+
+</div>
